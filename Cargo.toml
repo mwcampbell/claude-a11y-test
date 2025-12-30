@@ -1,0 +1,10 @@
+[package]
+name = "a11y_buttons"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+winit = "0.30"
+accesskit = "0.17"
+accesskit_winit = "0.23"
+softbuffer = "0.4"
